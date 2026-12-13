@@ -7,19 +7,19 @@ Cubre rutas y middleware, autenticación y sesiones, autorización (IDOR/BOLA), 
 ## Instalación
 
 ```bash
-npx skills add <owner>/<repo>
+npx skills add elicordero/auditoria-seguridad
 ```
 
 Opcional: elegir solo esta skill y el agente.
 
 ```bash
-npx skills add <owner>/<repo> --skill auditoria-seguridad -a opencode
+npx skills add elicordero/auditoria-seguridad --skill auditoria-seguridad -a opencode
 ```
 
 Instalación global:
 
 ```bash
-npx skills add <owner>/<repo> -g
+npx skills add elicordero/auditoria-seguridad -g
 ```
 
 ## Uso
